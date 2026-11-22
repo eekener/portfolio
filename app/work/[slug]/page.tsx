@@ -20,6 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${project.title} — ${project.client}`,
     description: project.desc,
+    robots: { index: false, follow: true },
     openGraph: {
       title: `${project.title} — ${project.client}`,
       description: project.desc,
