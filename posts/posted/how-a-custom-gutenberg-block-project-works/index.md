@@ -18,16 +18,16 @@ A custom Gutenberg block is a reusable building block for your content editors. 
 
 Good custom blocks do three things. They match your design exactly, they are simple for editors to use and they keep the site fast by loading only the code they need. That is the standard each stage below is built around.
 
-| Stage | What you provide | What you get |
-| --- | --- | --- |
-| 1. Brief | Goals, examples, design files | A clear picture of the project |
-| 2. Scoping | Answers and decisions | A written block specification |
-| 3. Agreement | Approval of scope and price | A defined scope and a start date |
-| 4. Setup | Access to hosting and the site | A safe staging environment |
-| 5. Build | Quick feedback | Working blocks on staging |
-| 6. Review | Testing by your real editors | A list of fixes, then the fixes |
-| 7. Launch | Go-ahead | Blocks live on your site |
-| 8. Handover | Questions | Documentation and a walkthrough |
+Here are the eight stages, with what you provide and what you get at each one:
+
+1. **Brief:** you provide goals, examples and design files. You get a clear picture of the project.
+2. **Scoping:** you provide answers and decisions. You get a written block specification.
+3. **Agreement:** you approve the scope and price. You get a defined scope and a start date.
+4. **Setup:** you provide access to hosting and the site. You get a safe staging environment.
+5. **Build:** you give quick feedback. You get working blocks on staging.
+6. **Review:** your real editors test the blocks. You get a list of fixes, then the fixes.
+7. **Launch:** you give the go-ahead. You get blocks live on your site.
+8. **Handover:** you ask questions. You get documentation and a walkthrough.
 
 ## 1. The Brief
 

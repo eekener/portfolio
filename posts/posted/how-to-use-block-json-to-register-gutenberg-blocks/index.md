@@ -99,13 +99,11 @@ Registering on the server is not optional if you want the block's assets to load
 
 This is the part that matters for performance. `block.json` has separate fields for each place an asset can load:
 
-| Field | Loads in | When |
-| --- | --- | --- |
-| `editorScript` | Editor | When the editor loads |
-| `editorStyle` | Editor | When the editor loads |
-| `style` | Editor and frontend | On the frontend only if the block is on the page |
-| `viewScript` | Frontend | Only if the block is on the page |
-| `viewScriptModule` | Frontend | Only if the block is on the page, as an ES module (WordPress 6.5 and later) |
+- **`editorScript`:** loads in the editor, when the editor loads
+- **`editorStyle`:** loads in the editor, when the editor loads
+- **`style`:** loads in the editor and on the frontend, and on the frontend only if the block is on the page
+- **`viewScript`:** loads on the frontend, only if the block is on the page
+- **`viewScriptModule`:** loads on the frontend, only if the block is on the page, as an ES module (WordPress 6.5 and later)
 
 The frontend rows are the important ones. A block's `style` and `viewScript` files load only on pages that actually contain the block. A slider block with 40 KB of JavaScript does not slow down your contact page.
 

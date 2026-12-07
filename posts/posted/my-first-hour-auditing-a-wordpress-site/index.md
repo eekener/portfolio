@@ -20,14 +20,14 @@ A full audit digs into every plugin, every template and every line of custom cod
 
 The first hour is triage. I am not fixing anything. I am looking for the problems that cost money or put the site at risk, and sorting everything I find into three groups: fix now, fix soon and can wait.
 
-| Minutes | What I look at |
-| --- | --- |
-| 0 to 10 | Access, backups and a safe place to work |
-| 10 to 20 | Theme and plugins |
-| 20 to 30 | Security basics |
-| 30 to 45 | Speed on a real phone |
-| 45 to 55 | How the site is built and how it is edited |
-| 55 to 60 | Writing up the findings |
+Here is how the hour is split:
+
+- **Minutes 0 to 10:** access, backups and a safe place to work
+- **Minutes 10 to 20:** theme and plugins
+- **Minutes 20 to 30:** security basics
+- **Minutes 30 to 45:** speed on a real phone
+- **Minutes 45 to 55:** how the site is built and how it is edited
+- **Minutes 55 to 60:** writing up the findings
 
 ## Access, Backups and a Safe Place to Work
 
